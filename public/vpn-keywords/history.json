@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "market": "RU",
+  "language": "ru",
+  "store": "Google Play",
+  "watchlist": [
+    {
+      "package": "jump.hokoapp.goxfreevpn",
+      "name": "ShadowGoVPN: VPN для Android",
+      "rating": 4.2,
+      "ratings": 95,
+      "downloads": "10,000+"
+    },
+    {
+      "package": "com.shadowap.gateway",
+      "name": "ShadowAp VPN",
+      "rating": 3.0,
+      "ratings": 8,
+      "downloads": "1,000+"
+    },
+    {
+      "package": "com.kollin627823.shieldXVPN",
+      "name": "Shadow X VPN",
+      "rating": null,
+      "ratings": null,
+      "downloads": "500+"
+    }
+  ],
+  "observations": [
+    {
+      "observedAt": "2026-12-28T14:44:00+08:00",
+      "keyword": "VPN",
+      "method": "google-play-web-ru",
+      "session": "signed-in web sample; personalized results possible",
+      "sourceUrl": "https://play.google.com/store/search?q=VPN&c=apps&hl=ru&gl=RU",
+      "status": "observed",
+      "results": [
+        {
+          "position": 1,
+          "package": "com.supervpn.vpn.free.proxy",
+          "name": "VPN Proxy Speed - Free VPN ™",
+          "rating": 4.4
+        },
+        {
+          "position": 2,
+          "package": "grape.products.jump",
+          "name": "Jump VPN",
+          "rating": 4.7
+        },
+        {
+          "position": 3,
+          "package": "com.ufovpn.connect.velnet",
+          "name": "UFO VPN: быстрый VPN",
+          "rating": 4.4
+        },
+        {
+          "position": 4,
+          "package": "com.pingsecure.client.app",
+          "name": "Ping VPN быстрый и безопасный",
+          "rating": 4.6
+        },
+        {
+          "position": 5,
+          "package": "com.premium_vpn.mobile",
+          "name": "Premium VPN: супер впн | proxy",
+          "rating": 4.9
+        },
+        {
+          "position": 6,
+          "package": "con.hotspot.vpn.free.master",
+          "name": "Free VPN ™- бесплатный ВПН",
+          "rating": 4.5
+        },
+        {
+          "position": 7,
+          "package": "com.cybear.vpn.proxy.connect",
+          "name": "Быстрый VPN: безопасный ВПН",
+          "rating": 4.3
+        },
+        {
+          "position": 8,
+          "package": "com.now.vpn",
+          "name": "Now VPN - Быстрый и безопасный",
+          "rating": 4.7
+        },
+        {
+          "position": 9,
+          "package": "free.vpn.unblock.proxy.vpn.master.pro",
+          "name": "VPN Proxy Master: Super Vpn",
+          "rating": 4.1
+        },
+        {
+          "position": 10,
+          "package": "io.speedtop.app",
+          "name": "SpeedTop VPN: Fast & Secure",
+          "rating": 3.9
+        },
+        {
+          "position": 11,
+          "package": "ch.protonvpn.android",
+          "name": "Proton VPN: быстрый и надёжный",
+          "rating": null
+        },
+        {
+          "position": 12,
+          "package": "com.hiro.vpn",
+          "name": "HiroVPN: рабочий VPN прокси",
+          "rating": 4.3
+        },
+        {
+          "position": 13,
+          "package": "app.jumpjumpvpn.jumpjumpvpn",
+          "name": "JumpJumpVPN: Быстрый, надежный",
+          "rating": 2.7
+        },
+        {
+          "position": 14,
+          "package": "free.vpn.unblock.proxy.turbovpn",
+          "name": "Turbo VPN - безопасный ВПН",
+          "rating": 4.1
+        },
+        {
+          "position": 15,
+          "package": "com.kekvpn.app",
+          "name": "KekVPN - Быстрый ВПН Прокси",
+          "rating": 4.1
+        },
+        {
+          "position": 16,
+          "package": "com.free.tiptop.vpn.proxy",
+          "name": "VPN — TipTop VPN",
+          "rating": 4.0
+        },
+        {
+          "position": 17,
+          "package": "com.brave.browser",
+          "name": "Brave: Браузер и Поиск Веб",
+          "rating": 4.7
+        },
+        {
+          "position": 18,
+          "package": "com.windscribe.vpn",
+          "name": "ВПН и прокси - Windscribe",
+          "rating": 3.4
+        },
+        {
+          "position": 19,
+          "package": "com.digitntwsystems.official",
+          "name": "OFL VPN: Безопасный ВПН | VPN",
+          "rating": 4.6
+        },
+        {
+          "position": 20,
+          "package": "com.piplnetwork.piplvpn",
+          "name": "Pipl VPN: рабочий впн",
+          "rating": 4.4
+        },
+        {
+          "position": 21,
+          "package": "com.vsemnetwork.vsemvpn",
+          "name": "Vsem VPN: Рабочая сеть",
+          "rating": 4.6
+        },
+        {
+          "position": 22,
+          "package": "com.opera.browser",
+          "name": "Личный браузер Opera",
+          "rating": 4.6
+        },
+        {
+          "position": 23,
+          "package": "com.expressvpn.vpn",
+          "name": "ExpressVPN: быстро и безопасно",
+          "rating": 2.0
+        },
+        {
+          "position": 24,
+          "package": "com.google.android.apps.subscriptions.red",
+          "name": "Google One",
+          "rating": 3.9
+        }
+      ],
+      "watchlist": [
+        {
+          "package": "jump.hokoapp.goxfreevpn",
+          "name": "ShadowGoVPN: VPN для Android",
+          "rating": 4.2,
+          "ratings": 95,
+          "downloads": "10,000+"
+        },
+        {
+          "package": "com.shadowap.gateway",
+          "name": "ShadowAp VPN",
+          "rating": 3.0,
+          "ratings": 8,
+          "downloads": "1,000+"
+        },
+        {
+          "package": "com.kollin627823.shieldXVPN",
+          "name": "Shadow X VPN",
+          "rating": null,
+          "ratings": null,
+          "downloads": "500+"
+        }
+      ]
+    }
+  ]
+}
